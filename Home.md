@@ -1,6 +1,4 @@
-Welcome to the Emizon wiki!
-
-***
+## Welcome to the Emizon wiki!
 
 [Database Schema](https://github.com/davidvous/Emizon/wiki/Database-Schema)
 
