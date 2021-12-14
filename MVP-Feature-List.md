@@ -23,7 +23,7 @@
 
 * Logged in users can create product orders
 
-# 5) Product Review Likes
+# 5) Product Ratings
 
-* Only logged in users can like or dislike a product review
-* All users can view the total likes on each product
+* Only logged in users can leave a product rating
+* All users can view the product ratings on a product
