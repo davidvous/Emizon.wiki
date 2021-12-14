@@ -12,9 +12,9 @@
 * Only logged in users will be able to create their shopping cart
 * Only logged in users can edit and delete their associated shopping cart
 
-# 3) Orders
+# 3) Product Orders
 
-* Logged in users can create orders
+* Logged in users can create product orders
 
 # 4) Product Reviews
 
