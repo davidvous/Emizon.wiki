@@ -23,7 +23,7 @@
 * All users can view all reviews for products
 * All users can see the likes or dislikes on a specific review
 
-# 5) Review Likes
+# 5) Product Review Likes
 
 * Only logged in users can like or dislike a product review
 * All users can view the total likes on each product
