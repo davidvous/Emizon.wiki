@@ -84,21 +84,6 @@
 - [ ] When viewing the items in my shopping cart, there should be a button that allows me to delete the item(s) in my shopping cart
 
 ***
-# Product Orders
-### 1. Create Order
-**User Story**
-- [ ] As a logged-in User, I want to be able to create an order utilizing my shopping cart.
-
-**Acceptance Criteria**
-- [ ] When I am at the checkout page and confirming my order, I would like to be able to enter a shipping address and payment information to place my order
-
-### 2. Read Order
-**User Story**
-- [ ] As a logged-in User, I want to be able to click on a specific order and see the details.
-
-**Acceptance Criteria**
-- [ ] When I am on the specific user's orders' page, I would like to be able to view the details of the order
-***
 
 # Product Review Functionality
 ### 1. Create Product Review
@@ -153,4 +138,20 @@
 
 **Acceptance Criteria**
 - [ ] When I am on a specific product page, if my product rating exists for that specific product, there will be an edit button I can click to edit it.
+***
+
+# Product Orders
+### 1. Create Order
+**User Story**
+- [ ] As a logged-in User, I want to be able to create an order utilizing my shopping cart.
+
+**Acceptance Criteria**
+- [ ] When I am at the checkout page and confirming my order, I would like to be able to enter a shipping address and payment information to place my order
+
+### 2. Read Order
+**User Story**
+- [ ] As a logged-in User, I want to be able to click on a specific order and see the details.
+
+**Acceptance Criteria**
+- [ ] When I am on the specific user's orders' page, I would like to be able to view the details of the order
 ***
