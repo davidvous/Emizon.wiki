@@ -51,43 +51,38 @@
 - [ ] When clicking this button/link the user is automatically logged in as a Demo User (previously created for showing off the app) without the need to fill out the signup/login form. 
 - [ ] The user is redirected if they successfully loggd
 ***
-# Songs
-### 1. Create Song Functionality
+# Shopping Cart
+### 1. Create Shopping Cart Functionality
 **User Story**
-- [ ] As a Logged-in User, I can create or add a song.
+- [ ] As a logged-in user, I want to be able to create a shopping cart
 
 **Acceptance Criteria**
-- [ ] A link/button appears in the sidebar to create a song (`/${user}/dashboard/songs/${song_name OR id}`)
-- [ ] When clicking this button/link the user gets redirected to a modal to enter meta-data for the song and also upload it.
-- [ ] The song is created and stored without a page re-render on (`/${user}/dashboard/`) which points to (`/${user}/dashboard/${song_name OR id}`)
+- [ ] When I’m on the product detail page, I would like to be able to enter a quantity and add those item(s) to my shopping cart
 ***
 
-### 2. View Songs Functionality 
+### 2. Read Shopping Cart Functionality
 **User Story**
-- [ ] As a Logged-in User, I can view all my current songs at (`/${user}/dashboard/songs/`).
+- [ ] As a logged-in user, I want to be able to click on the shopping cart icon in the navigation bar and view the details
 
 **Acceptance Criteria**
-- [ ] There is a pane in the sidebar that I can click to directly view all my songs.
-- [ ] In the user dashboard (`/${user}/dashboard/`), there is also a component or row that displays all my songs.
+- [ ] There is a pane in the sidebar that I can click to directly view all the items I currently have in my shopping cart.
 ***
 
-### 3. Update Songs Functionality 
+### 3. Update Shopping Cart Functionality
 **User Story**
-- [ ] As a Logged-in User, I can edit my songs at (`/${user}/dashboard/songs`).
+- [ ] As a logged-in user, I want to be able to edit the items that are in my shopping cart.
 
 **Acceptance Criteria**
-- [ ] When viewing a broad list of my songs, I can select a specific song to edit its details.
-- [ ] When in the view of a specific song (`/${user}/dashboard/songs/${song_name OR id}`), I can edit the meta-data of the song.
+- [ ] When viewing the items in my shopping cart, I would like to be able to edit the quantity of items in my shopping cart
 ***
 
-### 4. Delete Songs Functionality 
+### 4. Delete Shopping Cart Functionality
 **User Story**
-- [ ] As a Logged-in User, I can delete songs at (`/${user}/dashboard/songs`).
-- [ ] As a Logged-in User and viewing a specific song, I can delete that song (`/${user}/dashboard/songs/${song_name OR id}`).
+- [ ] As a Logged-in User, I want to be able to delete items from my shopping cart
 
 **Acceptance Criteria**
-- [ ] As a Logged-in User and viewing the broad overview of all current songs from my dashboard, I can delete a song.
-- [ ] When in the view of a specific song, I can delete the specific song.
+- [ ] When viewing the items in my shopping cart, there should be a button that allows me to delete the item(s) in my shopping cart
+
 ***
 # Playlists
 ### 1. Create Playlist Functionality 
