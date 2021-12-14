@@ -52,7 +52,7 @@
 - [ ] The user is redirected if they successfully loggd
 ***
 # Shopping Cart
-### 1. Create Shopping Cart Functionality
+### 1. Create Shopping Cart
 **User Story**
 - [ ] As a logged-in user, I want to be able to create a shopping cart
 
@@ -60,7 +60,7 @@
 - [ ] When I’m on the product detail page, I would like to be able to enter a quantity and add those item(s) to my shopping cart
 ***
 
-### 2. Read Shopping Cart Functionality
+### 2. Read Shopping Cart
 **User Story**
 - [ ] As a logged-in user, I want to be able to click on the shopping cart icon in the navigation bar and view the details
 
@@ -68,7 +68,7 @@
 - [ ] There is a pane in the sidebar that I can click to directly view all the items I currently have in my shopping cart.
 ***
 
-### 3. Update Shopping Cart Functionality
+### 3. Update Shopping Cart
 **User Story**
 - [ ] As a logged-in user, I want to be able to edit the items that are in my shopping cart.
 
@@ -76,98 +76,81 @@
 - [ ] When viewing the items in my shopping cart, I would like to be able to edit the quantity of items in my shopping cart
 ***
 
-### 4. Delete Shopping Cart Functionality
+### 4. Delete Shopping Cart
 **User Story**
-- [ ] As a Logged-in User, I want to be able to delete items from my shopping cart
+- [ ] As a logged-in User, I want to be able to delete items from my shopping cart
 
 **Acceptance Criteria**
 - [ ] When viewing the items in my shopping cart, there should be a button that allows me to delete the item(s) in my shopping cart
 
 ***
-# Playlists
-### 1. Create Playlist Functionality 
+# Product Orders
+### 1. Create Order
 **User Story**
-- [ ] As a Logged-in User, I can create a playlist from (`/${user}/dashboard`).
+- [ ] As a logged-in User, I want to be able to create an order utilizing my shopping cart.
 
 **Acceptance Criteria**
-- [ ] A link/button appears in the sidebar to create a playlist.
-- [ ] When clicking this button/link the user gets prompted to name the new playlist.
-- [ ] The playlist is dynamically created without a page re-render on (`/${user}/dashboard/`) which points to (`/${user}/dashboard/${playlist_name OR id}`)
+- [ ] When I am at the checkout page and confirming my order, I would like to be able to enter a shipping address and payment information to place my order
+
+### 2. Read Order
+**User Story**
+- [ ] As a logged-in User, I want to be able to click on a specific order and see the details.
+
+**Acceptance Criteria**
+- [ ] When I am on the specific user's orders' page, I would like to be able to view the details of the order
 ***
 
-### 2. View Playlists Functionality 
+# Product Review Functionality
+### 1. Create Product Review
 **User Story**
-- [ ] As a Logged-in User, I can view all my current playlists at (`/${user}/dashboard`).
+- [ ] As a logged-in User, I want to be able to create a review for a specific product.
 
 **Acceptance Criteria**
-- [ ] There is a pane in the sidebar that displays a broad overview of all current playlists.
-- [ ] When clicking on a specific playlist, the user dashboard will render the songs contained within that playlist.
+- [ ] When I am on a specific product page, I want to be able to write a review from a field at the bottom of the product page.
 ***
 
-### 3. Update Playlists Functionality 
+### 2. Read Product Review
 **User Story**
-- [ ] As a Logged-in User, I can edit playlists at (`/${user}/dashboard`).
-- [ ] As a Logged-in User, I can browse songs and add them to a specific playlist (`/${user}/dashboard/${playlist_name OR id}`), thereby editing the associated playlist.
+- [ ] As a logged-in User, I want to be able to view reviews for a specific product if it exists.
 
 **Acceptance Criteria**
-- [ ] When viewing the broad overview of all current playlists from my dashboard, I can re-order my playlists.
-- [ ] When in the view of a specific playlist (`/${user}/dashboard/${playlist_name OR id}`), I can edit the name of the playlist.
+- [ ] When I am on a specific product page, I can view all reviews for that specific product if they exist.
 ***
 
-### 4. Delete Playlists Functionality 
+### 3. Update Product Review
 **User Story**
-- [ ] As a Logged-in User, I can delete playlists at (`/${user}/dashboard`).
-- [ ] As a Logged-in User and viewing a specific playlist, I can delete that playlist (`/${user}/dashboard/${playlist_name OR id}`).
+- [ ] As a logged-in User, I want to be able to edit my own review for a specific product if it exists.
 
 **Acceptance Criteria**
-- [ ] As a Logged-in User and viewing the broad overview of all current playlists from my dashboard, I can delete a playlist.
-- [ ] When in the view of a specific playlist, I can delete the playlist.
+- [ ] When I am on a specific product page, if my review exists for that specific product, there will be an edit button I can click to edit it.
 ***
 
-# Followers/Following Functionality
-### 1. Create a Follower/Following relationship
+### 4. Delete Product Review
 **User Story**
-- [ ] As a Logged-in User, I can follow another user which .extends their genres liked to mine.
+- [ ] As a Logged-in User, I want to be able to delete my own review for a specific product if it exists.
 
 **Acceptance Criteria**
-- [ ] When viewing a user's profile, there is a button I can click to follow them.
+- [ ] When I am on a specific product page, if my review exists for that specific product, there will be a delete button I can click to delete it.
 ***
 
-### 2. View Followers/Following Functionality 
+# Product Review Ratings Functionality
+### 1. Create Product Rating
 **User Story**
-- [ ] As a Logged-in User, I can view all the people I am following or those who follow me at (`/${user}/dashboard`).
-
-**Acceptance Criteria**
-- [ ] There is a pane in the dashboard that displays a broad overview of all the people I am following and those who who follow me.
+- [ ] As a logged-in User, I want to be able to create a product review rating for a specific product.
 ***
 
-### 3. Delete Followers/Following Functionality 
+### 2. Read Product Rating
 **User Story**
-- [ ] As a Logged-in User, I can remove my relationship with who I follow and who my followers are at (`/${user}/dashboard`).
-- [ ] When viewing a user's profile, there is a button I can click to no longer follow them.
+- [ ] As a logged-in User, I want to be able to view product ratings for a specific product if it exists.
 
 **Acceptance Criteria**
-- [ ] As a Logged-in User, when viewing all the people I am following or those who follow me at (`/${user}/dashboard`), there is a button I can click to remove this relationship.
-- [ ] When in the view of a specific user's profile, there is a button I can click to no longer follow them.
+- [ ] When I am on a specific product page, I can view all product ratings for that specific product if they exist.
 ***
 
-# Search
-### Search Functionality
+### 3. Update Product Rating
 **User Story**
-- [ ] As a Logged-in User, I can search for meta-information regarding
-* artists 
-* songs (song titles and song albums)
-* playlists (my own playlists)
+- [ ] As a logged-in User, I want to be able to edit my own product rating for a specific product if it exists.
 
 **Acceptance Criteria**
-- [ ] There is a search link on the left. Upon clicking it, a search bar is rendered at the top of the main page.
-- [ ] Upon typing and completing a search term in the search bar, the to results in songs, artists, and playlists are displayed.
-
-# Continuous play while navigating site
-### Continuous Play Functionality
-**User Story**
-- [ ] As a Logged-in User, I can play a song and this persists as I browse through the different elements of the site.
-
-**Acceptance Criteria**
-- [ ] When clicking on songs, playlists, or profiles, the song does not stop playing.
+- [ ] When I am on a specific product page, if my product rating exists for that specific product, there will be an edit button I can click to edit it.
 ***
