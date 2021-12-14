@@ -1,0 +1,2 @@
+![Home Page Wireframe](https://media.discordapp.net/attachments/920219404480942101/920389976091414588/home_wireframe.png?width=674&height=869)
+![Product Page Wireframe](https://media.discordapp.net/attachments/920219404480942101/920391559374049361/Product_Page_wireframe.png?width=674&height=869)
