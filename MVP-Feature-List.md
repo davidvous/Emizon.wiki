@@ -12,16 +12,16 @@
 * Only logged in users will be able to create their shopping cart
 * Only logged in users can edit and delete their associated shopping cart
 
-# 3) Product Orders
+# 3) Product Reviews
 
-* Logged in users can create product orders
-
-# 4) Product Reviews
-
-* Only logged in users will be able to add a review for a selected product
+* Only logged in users will be able to create a review for a selected product
 * Only logged in users can edit or delete their own review
 * All users can view all reviews for products
 * All users can see the likes or dislikes on a specific review
+
+# 4) Product Orders
+
+* Logged in users can create product orders
 
 # 5) Product Review Likes
 
