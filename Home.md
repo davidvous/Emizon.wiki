@@ -9,6 +9,8 @@ Welcome to the Emizon wiki!
 [User Stories](https://github.com/davidvous/Emizon/wiki/User-Stories)
 
 ***
+
 [MVP Feature List](https://github.com/davidvous/Emizon/wiki/MVP-Feature-List)
 
+***
 Scorecard
