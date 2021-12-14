@@ -19,11 +19,12 @@
 * All users can view all reviews for products
 * All users can see the likes or dislikes on a specific review
 
-# 4) Product Orders
-
-* Logged in users can create product orders
-
-# 5) Product Ratings
+# 4) Product Ratings
 
 * Only logged in users can leave a product rating
 * All users can view the product ratings on a product
+
+# 5) Product Orders
+
+* Logged in users can create product orders
+
