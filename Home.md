@@ -2,16 +2,13 @@ Welcome to the Emizon wiki!
 
 ***
 
-List of Features
+[Database Schema](https://github.com/davidvous/Emizon/wiki/Database-Schema)
 
 ***
 
-Database Schema
+[User Stories](https://github.com/davidvous/Emizon/wiki/User-Stories)
 
 ***
-
-User Stories
-
-***
+[MVP Feature List](https://github.com/davidvous/Emizon/wiki/MVP-Feature-List)
 
 Scorecard
