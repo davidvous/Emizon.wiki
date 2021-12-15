@@ -1,1 +1,1 @@
-![Database Schema](https://media.discordapp.net/attachments/920219404480942101/920456851135529050/unknown.png?width=1210&height=869)
+![Database Schema](https://cdn.discordapp.com/attachments/920219404480942101/920700288573255700/unknown.png)
